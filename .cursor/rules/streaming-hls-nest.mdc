@@ -1,0 +1,15 @@
+---
+description: NestJS HLS delivery, CORS, and safe static paths
+globs: backend/**/*.ts
+alwaysApply: false
+---
+
+# Streaming + NestJS
+
+- Keep **metadata** (`/api/courses/...`) separate from **media** (`/media/hls/...`).
+- Set accurate `Content-Type` for `.m3u8` and `.ts` responses.
+- Enable CORS for the Next.js dev origin via `FRONTEND_ORIGIN` (default `http://localhost:3000`).
+- Never resolve user-controlled path segments without:
+  - mapping folders to known lessons from seeded metadata, and
+  - constraining filenames with `basename` plus a resolved-path prefix check against `storage/hls`.
+- Prefer small, testable controllers/services over growing `main.ts`.

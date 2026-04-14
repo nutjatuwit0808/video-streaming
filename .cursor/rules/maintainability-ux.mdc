@@ -1,0 +1,13 @@
+---
+description: Readable code and smooth, restrained UX defaults
+globs: frontend/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# Maintainability & UX
+
+- Prefer **small components** with a single reason to change (nav, player, page shells).
+- Typography, spacing, and color should feel **cohesive** across course pages—avoid one-off magic numbers when a shared token/class pattern exists.
+- Motion: use **short, purposeful** transitions (navigation, progress); avoid distracting loops.
+- Copy should explain **what happened** and **what to do next** (e.g. run the demo HLS script) when playback cannot start.
+- Match existing formatting and import style in the touched package—do not reformat unrelated files.

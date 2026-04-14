@@ -1,0 +1,11 @@
+Place your source clips here (not committed to git):
+
+- clip1.mp4 → encoded to HLS as lesson-1
+- clip2.mp4 → encoded to HLS as lesson-2
+- clip3.mp4 → encoded to HLS as lesson-3
+
+From the repository root, run:
+
+  ./scripts/encode-from-videos.sh
+
+Requires ffmpeg. See the main README for details and alternatives.

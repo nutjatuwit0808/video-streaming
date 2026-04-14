@@ -1,0 +1,43 @@
+# Dependencies (monorepo)
+node_modules/
+
+# Backend (NestJS)
+backend/dist/
+backend/coverage/
+
+# Frontend (also see frontend/.gitignore)
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Environment — allow committed examples
+.env
+.env.*
+!**/.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+*.swp
+*.swo
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Generated HLS media under storage (MPEG-TS segments; not TypeScript in src/)
+backend/storage/hls/**/*.ts
+backend/storage/hls/**/*.m4s
+backend/storage/hls/**/*.vtt
+
+# Deploy
+.vercel

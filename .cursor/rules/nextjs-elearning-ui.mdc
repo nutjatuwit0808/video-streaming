@@ -1,0 +1,13 @@
+---
+description: Next.js App Router patterns for the e-learning UI and player
+globs: frontend/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# Next.js e-learning UI
+
+- Use the **App Router** with server components for data fetching (`fetchCourse`, `fetchLessons`, `fetchLesson`).
+- Keep `hls.js` and playback side effects inside a **client component** (`"use client"`).
+- Build absolute manifest URLs with `NEXT_PUBLIC_API_URL` / `toAbsoluteMediaUrl` — the player must talk to the API host, not only the Next origin.
+- Provide clear **loading** and **error** states around the player; avoid silent failures.
+- Prefer accessible labels (`aria-label` on `<video>`, meaningful nav labels).

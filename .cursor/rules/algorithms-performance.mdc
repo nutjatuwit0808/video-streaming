@@ -1,0 +1,13 @@
+---
+description: Complexity clarity, predictable data structures, intentional rendering
+globs: "**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+# Algorithms & performance discipline
+
+- Prefer **documented complexity** in hot paths: e.g. build `Map`/`Set` indexes once instead of repeated nested scans.
+- Avoid **O(n²)** patterns when `n` can grow (lesson lists are tiny here—still model the right habit).
+- Name functions after **intent** (`getLessonByHlsFolder`) rather than vague verbs (`handle`, `process`) unless scope is truly tiny.
+- In React, keep expensive work out of render: derive memoizable structures outside JSX, split client boundaries deliberately.
+- Do not sprinkle micro-optimizations without a measured need—**clarity first**, then targeted fixes.
